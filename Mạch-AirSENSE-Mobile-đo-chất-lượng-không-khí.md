@@ -3,7 +3,7 @@ Welcome to the AirSENSE-Mobile-VGU wiki!
 
 ### Setup
 
-- [Home](https://github.com/Air-SENSE/AirSENSE-Mobile-VGU/wiki/)
+- [Home](https://github.com/Air-SENSE/AirSENSE-Mobile-VGU/wiki/home)
 - [Hardware](https://github.com/bdring/Grbl_Esp32/wiki/Hardware)
 - [ESP32 Dev Kit Versions](https://github.com/bdring/Grbl_Esp32/wiki/ESP32-DevKit-Versions)
 - [Compiling with PlatformIO](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-with-PlatformIO)
