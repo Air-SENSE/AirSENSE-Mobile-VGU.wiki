@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/Air-SENSE/AirSENSE-Mobile-VGU/wiki/home)
 - [Hardware](https://github.com/Air-SENSE/AirSENSE-Mobile-VGU/wiki/Hardware)
-- [Compiling with PlatformIO](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-with-PlatformIO)
+- [Compiling with PlatformIO](https://github.com/Air-SENSE/AirSENSE-Mobile-VGU/wiki/Compiling-with-PlatformIO)
 
 ### Design Guidelines
 
