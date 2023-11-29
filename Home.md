@@ -10,7 +10,7 @@ Welcome to the AirSENSE-Mobile-VGU wiki!
 
 ### Design Guidelines
 
-  - [Kết nối các cảm biến](https://github.com/bdring/Grbl_Esp32/wiki/Setting-Up-the-I-O-Pins)
+  - [Kết nối các cảm biến](https://github.com/Air-SENSE/AirSENSE-Mobile-VGU/wiki/Setting-Up-the-I-O-Pins)
 
 ### Using
 
