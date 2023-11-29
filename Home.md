@@ -14,23 +14,12 @@ Welcome to the AirSENSE-Mobile-VGU wiki!
 
 ### Using
 
-- [Sạc pin](https://github.com/bdring/Grbl_Esp32/wiki/Settings)
+- [Sạc pin](https://github.com/bdring/Grbl_Esp32/wiki/Charging)
 - [SD Card](https://github.com/bdring/Grbl_Esp32/wiki/Using-the-SD-Card)
-- [Bluetooth](https://github.com/bdring/Grbl_Esp32/wiki/Using-Bluetooth)
 
 ### Support
 
-- [Discord Server](https://discord.gg/7uKg7RXwha)
-- [FAQ](https://github.com/bdring/Grbl_Esp32/wiki/FAQ)
-- [Help with Switch Problems](https://github.com/bdring/Grbl_Esp32/wiki/Help-with-Switch-Problems)
-- [Requesting Help](https://github.com/bdring/Grbl_Esp32/wiki/Requesting-Help)
-
-### Development
-
-- [Pull Request Guidelines](https://github.com/bdring/Grbl_Esp32/wiki/Pull-Request-Guidelines)
-- [MSG Style Guide](https://github.com/bdring/Grbl_Esp32/wiki/MSG-Style-Guide)
-
-
+- [Requesting Help](https://github.com/Hocj2me)
 
 ### AirSENSE Fanpage (Next Gen)
 
