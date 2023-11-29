@@ -14,8 +14,8 @@ Welcome to the AirSENSE-Mobile-VGU wiki!
 
 ### Using
 
-- [Sạc pin](https://github.com/bdring/Grbl_Esp32/wiki/Charging)
-- [SD Card](https://github.com/bdring/Grbl_Esp32/wiki/Using-the-SD-Card)
+- [Sạc pin](https://github.com/Air-SENSE/AirSENSE-Mobile-VGU/wiki/Charging)
+- [SD Card](https://github.com/Air-SENSE/AirSENSE-Mobile-VGU/wiki/Using-the-SD-Card)
 
 ### Support
 
