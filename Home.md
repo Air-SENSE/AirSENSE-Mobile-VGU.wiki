@@ -7,8 +7,6 @@ Welcome to the AirSENSE-Mobile-VGU wiki!
 - [Hardware](https://github.com/Air-SENSE/AirSENSE-Mobile-VGU/wiki/Hardware)
 - [Compiling with PlatformIO](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-with-PlatformIO)
 - [Using the Serial Port](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage)
-- [Grbl_ESP32 Settings](https://github.com/bdring/Grbl_Esp32/wiki/Settings)
-- [Controlling Grbl_ESP32](https://github.com/bdring/Grbl_Esp32/wiki/Controlling-Grbl_ESP32)
 
 ### Design Guidelines
 
