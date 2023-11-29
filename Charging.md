@@ -1,0 +1,1 @@
+Dùng nguồn 5V để sạc vào cổng MicroUSB của mạch. Đèn đỏ là mạch đang sạc. Đèn Xanh là mạch đã đầy.  
